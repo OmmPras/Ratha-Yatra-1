@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bahuda Yatra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Bahuda Yatra 2025</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Volunteer</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <form action="php/register.php" method="POST" class="contact-form">
+            <label>Name: <input type="text" name="name" required></label>
+            <label>Email: <input type="email" name="email" required></label>
+            <label>Phone: <input type="text" name="phone" required></label>
+            <label>Message: <textarea name="message" id="message" rows="4"></textarea></label>
+
+            <button type="submit">Register</button>
+            <p class="success" style="color: green; display: none;">Thank you for registering!</p>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Bahuda Yatra Committee.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
